@@ -17,7 +17,7 @@ in the right order:
 ## Install
 
 ```bash
-git clone https://github.com/aayushpokhrel1/Design-Pipeline
+git clone https://github.com/enamelvault/Design-Pipeline
 cd Design-Pipeline
 bash scripts/install.sh        # or, in PowerShell: ./scripts/install.ps1
 ```
@@ -72,6 +72,6 @@ own written design system, and the skill was revised after each from what the ru
 [Claude Code](https://claude.com/claude-code), with impeccable, Emil Kowalski's skills and
 ui-ux-pro-max installed as user-level skills, and Python for the ui-ux-pro-max search script.
 
-Optional: with the [delegation pipeline](https://github.com/aayushpokhrel1/delegation-pipeline)
+Optional: with the [delegation pipeline](https://github.com/enamelvault/delegation-pipeline)
 installed, the pipeline offers to hand the approved edits to a cheaper model. The design skills
 still decide every change in your session, and the session reviews each diff.
